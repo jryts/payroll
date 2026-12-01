@@ -1,0 +1,33 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "backend feature",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Gevie Pitogo",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "csvtojson": "^2.0.10",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "express-fileupload": "^1.2.1",
+    "express-validator": "^6.10.0",
+    "jsonwebtoken": "^8.5.1",
+    "mkdirp": "^1.0.4",
+    "mysql2": "^2.2.5",
+    "node-datetime": "^2.1.2",
+    "node-fetch": "^2.6.1",
+    "nodemailer": "^6.6.0",
+    "nodemon": "^2.0.7",
+    "shortid": "^2.2.16",
+    "uuid": "^8.3.2",
+    "xlsx": "^0.17.0"
+  }
+}
